@@ -11,7 +11,7 @@ Computer Science graduate who builds full-stack applications with authentication
 - **Backend:** Node.js, Express.js, NestJS, REST APIs
 - **Databases:** MongoDB, Mongoose, PostgreSQL, Prisma
 - **AI:** Gemini API integration
-- **Tools:** Git, GitHub, Postman, VS Code
+- **Tools:** Git, GitHub, Postman, VS Code, Anti-gravity, Cursor, Claude Code, ChatGPT 
 
 ## 🚀 Featured Projects
 
@@ -21,7 +21,7 @@ Resume analysis platform that parses resumes into sections for users to verify, 
 
 ### Expenzaa
 Multi-tenant expense tracker for personal and organizational spending, with budgets, sub-budgets, invitations and role-based permissions.
-`MongoDB` `Express.js` `React` `Node.js` `Redux Toolkit`
+`MongoDB` `Express.js` `React` `Node.js` `Redux Toolkit` `Cloudinary` `Multer`
 
 ### Wood Form Studio
 Woodcraft business management system with Admin, Employee and Customer roles, covering orders, inventory, suppliers, PDF invoices and hourly wage tracking.
@@ -29,7 +29,7 @@ Woodcraft business management system with Admin, Employee and Customer roles, co
 
 ## 📚 Currently
 
-- Building CareerForge AI
+- Learning AI using Python and AI Assisted Software Development 
 - Strengthening OOP, DSA and backend development with NestJS
 
 ## 📫 Contact
