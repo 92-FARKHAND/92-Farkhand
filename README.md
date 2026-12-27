@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I’m Muhammad Farkhand Waqar 👋
 
-<!--
-**92-FARKHAND/92-Farkhand** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer (MERN · Next.js · NestJS)** from Rawalpindi, Pakistan
 
-Here are some ideas to get you started:
+Computer Science graduate who builds full-stack applications with authentication, role-based access control, multi-tenant design and Gemini AI integration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+- **Languages:** JavaScript (ES6+), TypeScript, C++, SQL
+- **Frontend:** React.js, Next.js, Redux Toolkit, RTK Query, Tailwind CSS, shadcn/ui
+- **Backend:** Node.js, Express.js, NestJS, REST APIs
+- **Databases:** MongoDB, Mongoose, PostgreSQL, Prisma
+- **AI:** Gemini API integration
+- **Tools:** Git, GitHub, Postman, VS Code
+
+## 🚀 Featured Projects
+
+### CareerForge AI (in development)
+Resume analysis platform that parses resumes into sections for users to verify, then checks compatibility with a job description using Gemini.
+`Next.js` `NestJS` `TypeScript` `PostgreSQL` `Prisma` `Cloudinary` `Zod`
+
+### Expenzaa
+Multi-tenant expense tracker for personal and organizational spending, with budgets, sub-budgets, invitations and role-based permissions.
+`MongoDB` `Express.js` `React` `Node.js` `Redux Toolkit`
+
+### Wood Form Studio
+Woodcraft business management system with Admin, Employee and Customer roles, covering orders, inventory, suppliers, PDF invoices and hourly wage tracking.
+`Next.js` `MongoDB` `Mongoose` `Tailwind CSS` `shadcn/ui`
+
+## 📚 Currently
+
+- Building CareerForge AI
+- Strengthening OOP, DSA and backend development with NestJS
+
+## 📫 Contact
+
+[Portfolio](https://m-farkhand-dev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/muhammad-farkhand-waqar-84117335a/) · [Email](mailto:farkhandwaqar786@gmail.com)
